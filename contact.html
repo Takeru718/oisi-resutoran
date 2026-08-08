@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お店紹介</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div id="loading">
+    <p>Loading...</p>
+    <div id="loading-screen"></div>
+  </div>
+    <header>
+    <h1>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="ロゴ">
+      </a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#about">お店紹介</a></li>
+        <li><a href="index.html#menu">メニュー</a></li>
+        <li><a href="index.html#shop">当店について</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+      <footer>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="">
+      </a>
+      <nav>
+        <ul>
+          <li>
+            <a href="index.html#about">お店紹介</a>
+          </li>
+          <li>
+            <a href="index.html#menu">メニュー</a>
+          </li>   
+          <li>
+            <a href="index.html#shop">当店について</a>
+          </li>
+           <li>
+            <a href="index.html#contact">お問い合わせ</a>
+          </li>              
+        </ul>
+      </nav>
+      <p class="copyright">&copy; 2026 OISI-RESUTORAN</p>
+    </footer>
+   <main class="lower-main">
+      <div class="lower-heading-group">
+        <h2>お問い合わせ</h2>
+        <p>ご不明点などがあれば、お気軽にお問い合わせください。</p>
+      </div>
+      <form class="form-box" action="https://api.staticforms.xyz/submit" method="post">
+        <input type="hidden" name="accessKey" value="sf_116762f75a5ae283bdf3a3d2">
+        <input type="hidden" name="redirecTo" value="https://www.sus.ac.jp/">
+        <div class="form-item">
+          <label>お名前</label>
+          <input type="text" name="name" placeholder="例）願食　二郎">
+        </div>
+        <div class="form-item">
+          <label>メールアドレス</label>
+          <input type="email" name="email" placeholder="例）example@example.com">
+        </div>
+        <div class="form-item">
+          <label>お問い合わせ内容</label>
+          <textarea rows="7" name="message" placeholder="お問い合わせ内容をご入力ください。"></textarea>
+        </div>
+        <div class="form-item">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </main>
+</body>
+</html>
